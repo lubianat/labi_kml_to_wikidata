@@ -1,0 +1,1072 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Imaging Facilities in Latin America</name>
+    <description/>
+    <Style id="icon-1899-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-9C27B0-nodesc-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-9C27B0-nodesc-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-9C27B0-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-9C27B0-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-9C27B0-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Imaging Facilities in Latin America</name>
+      <Placemark>
+        <name>Laboratorio Nacional de Microscopía Avanzada, Instituto De Biotecnología, UNAM</name>
+        <description>www.lnma.unam.mx</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -99.2343937,18.9836358,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Advanced Bioimaging Unit, Institut Pasteur de Montevideo</name>
+        <description>Unidad Mixta Universidad de la República - Institut Pasteur de Montevideo https://bit.ly/3hK7uXd</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -56.1184537,-34.8834579,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía Electrónica, Faculty of Sciences UdelaR</name>
+        <description>Integrada por los Laboratorios de M.E. de Transmisión y M.E. de Barrido https://bit.ly/3enP2kU</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -56.1172877,-34.8820816,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía Avanzada UMA, Pontificia Universidad Católica de Chile </name>
+        <description>http://microscopia.uc.cl/</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -70.6399544,-33.4418068,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopia Aplicada a Estudios Moleculares y Celulares (LAMAE), Faculty of Engineering (UNER)</name>
+        <description>http://ingenieria.uner.edu.ar/grupos/microscopia</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -60.5216529,-31.8326845,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lab. Molec. Neurobiology/Superresolution Microscopy. </name>
+        <description><![CDATA[Instituto de Investigaciones Biomédicas UCA-CONICET (BIOMED) https://bit.ly/36LDzqY<br>Contacto: Dr Francisco Barrantes]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3652934,-34.616554,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>UFMG Microscopy Center</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -43.9685134,-19.8755741,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>CENTRO NACIONAL DE BIOLOGIA ESTRUTURAL E BIOIMAGEM</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -43.2348893,-22.8416728,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Facilidades de Apoio a Pesquisa (CEFAP-USP)</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -46.7335653,-23.5684518,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Investigación en Ciencias Biomedicas, Pontifical Xavierian University</name>
+        <description>https://ciencias.javeriana.edu.co/servicios/unidad-ciencias-biomedicas</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0646645,4.6284875,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Imaging and Microscopy Facility, Leloir Institute Foundation</name>
+        <description>https://www.leloir.org.ar/servicios/microscopia/</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4341409,-34.6042661,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Plataforma de Microscopía Confocal / Laboratorio de Neurobiología Comparada,  Instituto de Investigaciones Biologicas Clemente estable.</name>
+        <description><![CDATA[https://www.gub.uy/ministerio-educacion-cultura/iibce<br>Confocal: https://bit.ly/3ikF2tL<br>Fuerza Atómica: https://bit.ly/36E36T6<br>Trans. Elec. Microscopy: https://bit.ly/3iiPFNN]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -56.1426497,-34.8875445,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Servicio de Microscopía de fluorescencia y electrónica, Instituto De Histologia Y Embriologia De Mendoza IHEM</name>
+        <description><![CDATA[Servicio de Microscopía de fluorescencia y electrónica<br>https://bit.ly/3iisF1r]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -68.8753909,-32.883406,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopía, Facultad de Ciencias Exactas y Naturales UNCuyo</name>
+        <description>Contacto: Lucia B. Avalle</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -68.8682217,-32.8833086,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Microscopy Platform Electron Microscopy Rudolph Barth - FIOCRUZ</name>
+        <description>Contacto: Susana Corte-Real</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -43.2439642,-22.8776235,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopía e Histología Vegetal CICY</name>
+        <description>Conacto: Ángela Ku</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -89.638652,21.0291144,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Microscopía (MicroCore), UNIANDES</name>
+        <description>https://microcore.uniandes.edu.co/es/</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0658611111111,4.60155555555556,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía Avanzada, BioMimic InEcol</name>
+        <description><![CDATA[Instituto de Ecología<br><br>https://bit.ly/36H3sbE]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -96.9453137,19.5130121,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LNBio - Laboratório Nacional de Biociências</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -47.0536574,-22.8039351,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía, Universidad Mayor (UM^2)</name>
+        <description><![CDATA[DESCRIPTION<br>The Unidad de Microscopía Universidad Mayor (UM^2) is a cutting-edge facility dedicated to providing advanced microscopy services to researchers, professionals, and students at both undergraduate and postgraduate levels. The facility is part of broader initiatives such as the LiSIUM (Light-Sheet Imaging at Universidad Mayor) program, which focuses on promoting light-sheet microscopy across Latin America.<br> <br>EQUIPMENT / TECHNICS<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Light-sheet microscopy	<br><br>High-speed imaging | Light Microscopy | Functional Imaging and specialized methodologies, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USE IT?<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>https://www.linkedin.com/in/lisiumchile/ https://www.instagram.com/lisium_chile/ https://twitter.com/LiSIUM_Chile<br><br>Luz María	Fuentealba Pérez: luz.fuentealba@umayor.cl]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -70.616036,-33.377296,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ADMiRA (Advanced Microscopy Applications Unit)</name>
+        <description><![CDATA[DESCRIPTION<br>The Advanced Microscopy Applications Unit of the National Cancer Institute of Mexico answers your research questions in any scientific, medical or industrial discipline through capture, processing, image analysis, training and sample preparation services for microscopy.<br><br>EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy, Polarized light microscopy, Darkfield light microscopy<br><br>TECHNIQUES<br>Array tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), Challenges Framework | Image Data and Image Analysis | Medical image data services, Correlative Light Electron Microscopy (CLEM) | Light Microscopy, Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, Expansion Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Recovery after Photobleaching (FRAP) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, Focused ion beam scanning EM (FIB-SEM) | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), Image analysis | Image Data and Image Analysis | Biological image data services, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Light-sheet mesoscopic imaging (SPIM or dSLSM) | Light Microscopy | Mesoscopic Imaging, Live-cell CLEM | Multimodal Correlative Microscopy | Live-cell imaging and EM, Microdissection | Light Microscopy | Functional Imaging and specialized methodologies, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy, Single molecule localization microscopy (SMLM) | Light Microscopy | Fluorescence Nanoscopy, Structure Illumination Microscopy (SIM) | Light Microscopy | Fluorescence Microscopy, Tissue Clearing | Light Microscopy | Functional Imaging and specialized methodologies, Total Internal Reflection Fluorescence Microscopy (TIRF) | Light Microscopy | Fluorescence Microscopy, Two-photon microscopy (2P) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USE IT?<br>Open with Full Service available<br><br>CONTACT<br>Alejandro	López Saavedra: alex@admiramicro.com.mx<br>https://admiramicro.com.mx]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -99.1607547,19.2892743,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratório de Microscopia Eletrônica</name>
+        <description><![CDATA[URCA - Universidade Regional do Cariri<br>Contact details: https://bit.ly/3tpO66d]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -39.4153503,-7.2382238,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro Integral De Microscopia Electrónica</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -65.2769853,-26.8291786,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Plataforma Argentina de Biología Estructural y Metabolómica (PLABEM)</name>
+        <description><![CDATA[Instituto de Biología Molecular y Celular de Rosario (IBR)<br>http://www.plabem.gob.ar/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -60.6247243,-32.970302,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Research Center in Microscopic Structures</name>
+        <description><![CDATA[UCR, Centro de Investigación en Estructuras Microscópicas (CIEMic)<br><br>https://bit.ly/38YCv84]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -84.0437968,9.940196,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Smithsonian Tropical Research Institute (STRI) - Microscopy Center</name>
+        <description><![CDATA[DESCRIPTION<br>Light microscopy and confocal<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy<br><br>Feedback Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USE IT?<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Carlos	Jaramillo: jaramilloc@si.edu<br><br>Smithsonian Tropical Research Institute<br>https://stri.si.edu/es/estacion/ctpa]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -79.5473269,8.9614983,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Microscopía de Fluorescencia Gregorio Weber</name>
+        <description>Faculty of Exact and Natural Sciences, UBA</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4428131,-34.5424906,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Alta Resolución (LAR), CURE, Udelar</name>
+        <description><![CDATA[DESCRIPTION<br>We have a HRS-TEM Jeol JEM 2100, 200kV, LaB6, bright field and dark field detectors for Scanning mode, high contrast apperture, CCD camera GATAN ORIUS 1000, point resolution 2,3 Angstroms (although we reach 1.9 A) equiped with EDS OXFORD X-Max 65T, DIGISCAN II. We also have an ELSA Ultra Low Profile Cryo-holder from GATAN with a GATAN Temperature Controller, Cryo-Transfer Station and Turbo Pumping Station. Capacity to perform Electron Tomography and Cryo-ET.<br> <br>TECHNICUES / EQUIPMENT<br>Scanning Transmission Electron Microscopy<br><br>Cryo Electron Tomography (cryoET) | Electron Microscopy | Cryo-EM, Cryo Transmission EM (cryoTEM) | Electron Microscopy | Cryo-EM, Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, Transmission EM of chemically fixed samples | Electron Microscopy | Ultrastructural Analysis in 2D<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp)<br><br>CONTACT<br>Alvaro Olivera: alvarobq@gmail.com<br>hrtemgdmea@gmail.com<br>https://www.gdmea.cure.edu.uy/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -54.3210435,-34.489863,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopía Confocal</name>
+        <description>UNAB - Facultad de Ciencias Biológicas</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -70.6676967,-33.4512958,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Micro y Nano Biotecnología, Centro de Instrumentación de Microscopía</name>
+        <description><![CDATA[IPN National School of Biological Sciences<br><br>https://www.encb.ipn.mx/servicios/cim.html]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -99.1456769,19.498896,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Entrenamiento de microscopía SANITAS</name>
+        <description>https://www.sanitastec.com/capacitacion</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0369186,4.8775968,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>CMABio - Centro Multiusuário para Análise de Fenômenos Biomédicos</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -60.0061496,-3.1193349,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopía Confocal </name>
+        <description>Universidad Catolica del Maule, Talca, Chile</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -71.6199998,-35.4354218,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Instituto de Investigaciones Biotecnológicas</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -58.5249377,-34.5796638,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Investigaciones en Bionanociencias (CIBION)</name>
+        <description><![CDATA[DESCRIPTION<br>We count with all modalities of super-resolution fluorescence microscopy<br><br>TECHNIQUES<br>Fluorescence microscopy, Superresolution Fluorescence Microscopy	<br><br>4Pi microscopy | Light Microscopy | Fluorescence Nanoscopy, Anisotropy/Polarization Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies, Single molecule localization microscopy (SMLM) | Light Microscopy | Fluorescence Nanoscopy, Stimulated Emission Depletion Microscopy (STED) | Light Microscopy | Fluorescence Nanoscopy, Total Internal Reflection Fluorescence Microscopy (TIRF) | Light Microscopy <br><br>WHO CAN USE IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Lucía Lopez: lucia.lopez@conicet.gov.ar<br>https://cibion.conicet.gov.ar/ ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4284272,-34.5817973,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Instituto de Fisiología y Biofísica Bernardo Houssay (IFIBIO Houssay)</name>
+        <description>https://ifibio-uba.conicet.gov.ar/confocal/</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.3982543,-34.598056,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía, Fundación Ciencia y Vida</name>
+        <description>https://www.cienciavida.org/research/biology-of-neurodegeneration/</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -70.6176362,-33.4727733,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Servicio de Microscopia Avanzada</name>
+        <description>https://www.ibyme.org.ar/servicios/6/microscopia</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4587959,-34.557967,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio Ensamblaje Viral - Microscopía Electrónica de Transmisión</name>
+        <description><![CDATA[Centro de Investigacion de Ciencias de la Salud y Biomedicina - CICSaB<br>http://www.fc.uaslp.mx/licbiologia/ensamblaje_viral.html]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -101.0250966,22.1515137,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Plataforma de Microscopía Confocal y de Epi-fluorescencia</name>
+        <description><![CDATA[Instituto Max Planck Argentina - Instituto de Investigación en Biomedicina de Buenos Aires<br>http://ibioba-mpsp-conicet.gov.ar/index.php/es/microscopia-confocal/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4283162,-34.5817447,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Citometría IMSS - Zacatecas</name>
+        <description>Contacto: Dr Julio Casteñeda Delgado </description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -102.5794982,22.7753798,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Image Acquisition and Processing Center- CAPI</name>
+        <description>Centro de Aquisição e Processamento de Imagens- CAPI</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -43.9667649,-19.8678839,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de instrumentación óptica y materiales, Universidad de Carabobo</name>
+        <description>Facultad Experimental de Ciencias y Tecnología</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -68.0167036,10.2761782,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía del Instituto de Bología Molecular y Celular de Rosario (UM-IBR)</name>
+        <description><![CDATA[DESCRIPTION<br>"Se ofrecen servicios de microscopia óptica de campo amplio o confocal de barrido láser. Estos servicios incluyen, según las necesidades de usuario, el asesoramiento inicial para el diseño experimental óptimo requerido, la visualización y captura de imágenes en los equipos de microscopía disponibles y el posterior procesamiento de imágenes.<br>Así mismo, se ofrecen servicios de preparación de cortes histológicos de muestras biológicas mediante técnicas de crioinclusión y crioseccionamiento para distintas aplicaciones en investigación y diagnóstico clínico.<br><br>TECHNIQUES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Reflection light microscopy	<br><br>in vivo optical imaging | Animal & Plant Imaging, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USE IT?<br>Open with Full Service available<br><br>CONTACT<br>Ramiro Rodriguez: rrodriguez@ibr-conicet.gov.ar<br>https://ibr-conicet.gov.ar/unidad-de-microscopia/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -60.625139,-32.9700963,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Investigación Básica en Psicología, Facultad de Psicología</name>
+        <description>Universidad de la República  https://cibpsi.psico.edu.uy/</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -56.1788955,-34.8995195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Grupo de Biofotónica, LEC Laboratorio de Electrónica Cuántica, UBA</name>
+        <description>Departamento de Física, Universidad de Buenos Aires                                    </description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4396099,-34.5438894,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>REDECA - Red de Equipamiento Científico Avanzado, Facultad de Medicina, UChile</name>
+        <description>Apoyar la investigación científica básica, aplicada en el ámbito de la biomedicina, y a estudios clínicos; facilitando, a través de profesionales especializados, el acceso a los equipos, servicios y capacitación, acorde a sus propósitos experimentales. (Contacto: redeca@med.uchile.cl)  https://redeca.med.uchile.cl/</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -70.6558249,-33.4194082,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopía Óptica (LMO)</name>
+        <description>The LMO lab is open to everyone whom is interested in researching areas as optics, biology, materials, chemistry and medical. The LMO it is equipped with the most used devices to visualize organic and inorganic samples. The facility it is open to all CIO´s researchers and students, and is accessible to outside groups upon request. (Contact: jmflores@cio.mx)  https://www.cio.mx/microscopia_LMO.php</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -101.7047953,21.1537988,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Microscopías Avanzadas (CMA)</name>
+        <description>Se brindan servicios a terceros en microscopía electrónica de barrido y en microscopía de fuerza atómica cma@df.uba.ar</description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -58.4425181,-34.5425259,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad Microscopia Confocal Instituto de Biología - Universidad de Antoquia</name>
+        <description><![CDATA[(Contact: serviciosmicrofv1000@udea.edu.co)   https://goo.su/zykRy                                               Services:<br>Optical sectioning of samples with: probes, proteins and fluorescent QDots.<br>3D reconstruction.<br>Records of fluorescent living organisms and cells.<br>Spectral separation of fluorophores with close emission/excitation spectra.<br>Detection and analysis of up to 12 fluorophores in the same sample.<br>FRAP and FRET analysis.<br>Uncaging experiments or photoactivatable compounds.<br>Immunofluorescence sampling of plant and animal tissue; microorganisms and cells in culture*.<br>Data images storage on Server.<br>Image: Deconvolution, Processing, analyses and quantification]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -75.5688416,6.2677479,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Nanociencia y Nanotencología CENCINAT, Universidad de las Fuerzas Armadas ESPE</name>
+        <description><![CDATA[El Centro proporciona profesores y equipamiento para la Maestría de Investigación en Nanotecnología y servirá para que se incremente el número de investigadores en el Ecuador con una excelente formación académica y un alto nivel en investigación científica. <br>https://cencinat.espe.edu.ec/ <br><br>Fluorescence microscopy / Confocal light microscopy / Scanning light microscopy / Atomic force microscopy]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -78.4425119,-0.3148217,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de equipos de alta tecnología, Universidad Peruana Cayetano Heredia - Campus Central</name>
+        <description><![CDATA[Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy <br>Descripción del instrumento:  Zeiss LSM 880 , sistema de super resolución Airyscan, software avanzado (Zen Black y Zen Blue) permite el procesado de la imagen obtenida de manera que esta queda lista para su publicación final, además permite realizar reconstrucción 3D in situ. <br><br>Contact: Billy	Cabanillas	billy.cabanillas.a@upch.pe<br>https://ciencias.cayetano.edu.pe/equipos-especializados/ ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -77.0565049,-12.0239773,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía Electrónica, Zeiss Reference Center, Universidad Austral de Chile (UME-UACh)</name>
+        <description><![CDATA[La Unidad de Microscopía Electrónica tiene como misión contribuir a potenciar los esfuerzos en I+D+i que realizan investigadores, profesionales, estudiantes de pre y posgrado al interior de nuestra Universidad, en otras instituciones de educación superior, así como con empresas e instituciones públicas y privadas. <br>Contamos con tres microscopios electrónicos (uno de transmisión y dos de barrido), una moderna infraestructura y un grupo profesional altamente calificado para asesorar y entregar apoyo técnico. Todo gestionado a través del modelo de core-facility que permite hacer más eficiente nuestra administración, garantizando una mayor accesibilidad, disponibilidad y aprovechamiento de los recursos.<br><br>EQUIPMENT & TECHNICS:<br>Microscopios de barrido y de transmisión. <br>Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, EM tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), High-speed imaging | Light Microscopy | Functional Imaging and specialized methodologies, Immuno-gold EM on resin sections | Electron Microscopy | Ultrastructural localization of molecules, Pre-embedding immunolabelling | Electron Microscopy | Ultrastructural localization of molecules, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy, STEM tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM)<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT:<br>Christian Pozas: christian.pozas@uach.cl<br>http://microscopiaelectronica.uach.cl/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -73.24903,-39.8068689,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopia e Imagen- Universidad Nacional de Colombia Sede Palmira</name>
+        <description><![CDATA[El laboratorio de Microscopía e Imagen de la Universidad Nacional de Colombia ofrece servicios especializados de microscopía óptica y electrónica de gran utilidad en investigación y desarrollo de sectores agropecuario, ambiental, agroindustrial, químico, farmacéutico, de la región pacífica de Colombia.<br><br>EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy, Polarized light microscopy<br><br>CONTACT<br>Carlos Agueldo Morales: ceagudelomo@unal.edu.co <br>microscopia_pal@unal.edu.co<br>http://laboratorios.palmira.unal.edu.co/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -76.3073892,3.5119486,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Electron Microscopy Laboratory (LME)-INFABIC</name>
+        <description><![CDATA["The National Institute of Photonics Applied to Cell Biology was created from the association of the Physics Institue Gleb Wataghin and the Biology Insitute at Unicamp, with the goal of institutionalizing the collaborations between Physics and Biomedical Sciences and developing advanced studies on biological material using last generation lasers and nonlinear optical techniques and equipment.<br>The decision to establish a headquarters laboratory at the Institute of Biology had as an aim approach the end user to these new facilities and dissociate the headquarters laboratory from the laboratory of Photonics Applied to Cell Biology at IFGW, headed by Dr. Carlos Lenz Cesar, and responsible for the prospection of novel Technologies. These technologies are passed on to INFABIC, where the end-users receive the necessary support for their studies and research.<br><br>EQUIPMENT/TECHNICS<br>Single photon confocal microscopy;<br>Two-photon or multiphoton microscopy;<br>Intravital microscopy;<br>Laser microdissection;<br>Second harmonic generation (SHG);<br>Third harmonic generation (THG);<br>Raman microscopy and Coherent antiStokes Raman scattering (CARS);<br>Fluorescence recovery after photobleaching (FRAP);<br>Fluorescence lifetime imaging (FLIM);<br>Förster resonant energy transfer (FRET);<br>Fluorescence correlation spectroscopy (FCS);<br>Spinning disk for 4D microscopy;<br>Atomic force microscopy / tip enhancement;<br>Optical tweezers."<br><br>CONTACT<br>infabic@unicamp.br<br>http://inct-infabic.net.br]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -47.0671792,-22.8165881,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Instituto de Investigaciones Bioquímicas de Bahía Blanca (INIBIBB)</name>
+        <description><![CDATA[DESCRIPTION<br>Análisis de estructuras, moléculas y partículas<br>con alta resolución y contraste en diversas<br>ramas de la ciencia.<br><br>EQUIPMENT<br>Increased resolution confocal microscopy<br>Image Scanning microscopy<br>Light Microscopy<br>Fluorescence Microscopy<br>Laser Scanning Confocal Microscopy (LSCM/CLSM)<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>inibibb@inibibb-conicet.gob.ar]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -62.2342859,-38.6659603,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratório de Microscopia Confocal - LMC, UNIPEX - FMB</name>
+        <description><![CDATA[DESCRIPTION<br>The Experimental Research Unit -UNIPEX is a multi-user unit dedicated to scientific research at the School of Medicine of Botucatu – FMB/UNESP. The objective is to offer infrastructure and services to support scientific research.<br><br>EQUIPMENT<br>Fluorescence (Cross-)Correlation Spectroscopy (FCS/FCCS) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Live-cell CLEM | Multimodal Correlative Microscopy | Live-cell imaging and EM<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>dias.melicio@unesp.br<br><br>https://www.fmb.unesp.br/#!/pesquisa/unidade-de-pesquisa-experimental/laboratorios-bioterios/laboratorios/microscopia/confocal/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -48.4979396,-22.8873899,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Microscopy Unit | Faculty of Medicine | National Autonomous University of Mexico (UNAM) - UMICFM</name>
+        <description><![CDATA[DESCRIPTION<br>This Unit has the equipment to carry out a wide range of techniques in microscopy, advanced optics, scanning electron, scanning transmission and nanotomography in order to provide service to the scientific and student community of the National Autonomous University of Mexico as well as to public and private sector institutions. The Unit has highly qualified personnel in the different microscopy techniques for the development of scientific research and technological development projects in the agricultural, environmental, forestry, nanosciences and industrial areas.<br><br>TECHNICUES / EQUIPMENT<br>4Pi microscopy | Light Microscopy | Fluorescence Nanoscopy, Array tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), Correlative Light Electron Microscopy (CLEM) | Light Microscopy, Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Electron Microscopy (EM) | Electron Microscopy, EM tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), Focused ion beam scanning EM (FIB-SEM) | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy, STEM tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM)<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>umicroscopiafm@unam.mx<br>https://unidadmicroscopia.facmed.unam.mx/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -99.1796025,19.3339355,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>CEMINCO - Centro de Micro y Nanoscopía de Córdoba, CONICET-UNC</name>
+        <description><![CDATA[DESCRIPTION<br>CEMINCO is a shared Core Facility for micro- and nanoscopy services located in Córdoba, Argentina. It is operated by researchers from the National Scientific and Technical Research Council (CONICET) and technical professionals from CONICET’s Support Staff Career Track, and integrates microscopy equipment belonging to both CONICET and the National University of Córdoba (UNC).<br><br>TECHNIQUES/EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy, Reflection light microscopy<br><br>Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Fluorescence (Cross-)Correlation Spectroscopy (FCS/FCCS) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Recovery after Photobleaching (FRAP) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, High-speed imaging | Light Microscopy | Functional Imaging and specialized methodologies, High-throughput microscopy/high content screening (HTM/HCS) | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Spinning Disk Confocal Microscopy systems (SDCM) | Light Microscopy | Fluorescence Microscopy, Stimulated Emission Depletion Microscopy (STED) | Light Microscopy | Fluorescence Nanoscopy, Total Internal Reflection Fluorescence Microscopy (TIRF) | Light Microscopy | Fluorescence Microscopy, Two-photon microscopy (2P) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USED IT?<br>Open with Full Service available<br><br>CONTACT<br>carlos.mas@unc.edu.ar<br>https://ceminco.conicet.unc.edu.ar/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -64.1852032,-31.4339981,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Biología del Desarrollo, Pontificia Universidad Católica del Ecuador</name>
+        <description><![CDATA[DESCRIPTION<br>Develompental Biology laboratory equiped with optical and fluorescence microscopes. Provides training in research and bioimanging to undergraduate and master's students. <br><br>TECHNIQUES/EQUIPMENT<br>Optical microscopy, Fluorescence microscopy<br><br>Anisotropy/Polarization Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, Feedback Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, in vivo optical imaging | Animal & Plant Imaging, Tissue Clearing | Light Microscopy | Functional Imaging and specialized methodologies<br><br>WHO CAN USED IT?<br>Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Andrés 	Romero-Carvajal	maromero@puce.edu.ec]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -78.4913324317774,-0.210836933376307,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratório de Microscopia Avançada (LMA), Hospital Universitário Clemente de Faria</name>
+        <description><![CDATA[DESCRIPTION<br>In 2023, the Advanced Microscopy Laboratory at the State University of Montes Claros – LMA/Unimontes was inaugurated, being a multi-user body linked to the Health Research Institute and Center for Biological and Health Sciences at Unimontes.<br><br>TECHNIQUES/EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Transmission and scanning electron microscopy<br><br>Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies, Intravital microscopy (IVM) | Light Microscopy | Functional Imaging and specialized methodologies, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Live-cell CLEM | Multimodal Correlative Microscopy | Live-cell imaging and EM, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>https://unimontes.br/laboratorio-de-microscopia-avancada/<br>Coordinating Professor: Dr. André Luiz Sena Guimarães<br>andreluizguimaraes@gmail.com<br>Responsible Microscopy Technique: Msc. Andréia Luiza Oliveira Costa]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -43.8723,-16.733784,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Microscopy laboratory, Regional College Amazon Ikiam</name>
+        <description><![CDATA[DESCRIPTION<br>The microscopy laboratory of the Universidad Regional Amazónica Ikiam has a microscope with fluorescence functionality (red, blue, green and yellow filter), phase contrast, differential interference contrast (DIC), dark field and bright field; unique in the Ecuadorian Amazon region. In addition, we have an inclusion center and the necessary equipment to perform histological sections. Finally, we have an ultra microtome to perform electron microscope sections.<br> <br>TECHNIQUES/EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Darkfield light microscopy<br><br>Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Image analysis | Image Data and Image Analysis | Biological image data services<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Marco 	Viteri	marco.viteri@ikiam.edu.ec<br>https://www.ikiam.edu.ec/index.php/coordinacioninvestigacioninnovacion/laboratorios-de-investigacion/laboratorio-de-microscopia/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -77.862595,-0.9504963,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Núcleo integrado de Microscopia Avanzada, Instituto de Investigaciones Científicas y Servicios de Alta Tecnología de Panamá AIP</name>
+        <description><![CDATA[DESCRIPTION<br>We are an incipient microscopy core facility. We offer Fluorescent confocal microscopy and STEM<br> <br>TECHNIQUES/EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Electron Miscroscopy<br><br>Electron Microscopy (EM) | Electron Microscopy, in vivo optical imaging | Animal & Plant Imaging, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USED IT?<br>Open with Full Service available<br><br>CONTACT<br>Armando 	Castillo<br> microscopia_indicasat@indicasat.org.pa<br>https://www.instagram.com/cima_indicasat/?img_index=1]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -79.5842479,9.0014411,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Electro Microscopy Laboratory, CONICET Bahía Blanca</name>
+        <description><![CDATA[DESCRIPTION<br>Electron microscopia laboratory. SEM-EDX and TEM facilities for samples of Life ans material Sciences. Expertise in sample preparaton, microscopy observation and Image processing and Analysis.<br> <br>TECHNIQUES/EQUIPMENT<br>Transmission electron microscopy and scanning electron microscopy. X ray energy dispersive microanalysis<br><br>Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, Image analysis | Image Data and Image Analysis | Biological image data services, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy, Transmission EM of chemically fixed samples | Electron Microscopy | Ultrastructural Analysis in 2D<br><br>WHO CAN USED IT?<br>Open with Full Service available<br><br>CONTACT<br>Maria Julia	Yañez: mjyanez@criba.edu.ar<br>microscopiabbca@gmail.com<br>https://bahiablanca.conicet.gov.ar/microscopia/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -62.2347342,-38.665525,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LME Laboratorio de Microscopía Electrónica CCT Rosario, IFIR CONICET-UNR Rosario Physics Institute</name>
+        <description><![CDATA[DESCRIPTION<br>The Laboratorio de Microscopía Electrónica LME CCT Rosario has optical microscopies and a scanning electron microscopy equipe with EDS and EBSD technique. It also has two sample preparation labs: one of the to material science and the other to biological samples. <br><br>TECHNIQUES/EQUIPMENT<br>Optical microscopy, Scanning light microscopy, sample preparation<br><br>Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy<br><br>WHO CAN USED IT?<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>lab.sem@rosario-gov.ar]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -60.6253574,-32.9703605,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Salvador Zubirán National Institute of Health Sciences and Nutrition</name>
+        <description><![CDATA[DESCRIPTION<br>"Research, teaching and research...<br>In the electron microscopy laboratory we are dedicated to processing and observing biological samples from research projects related to tuberculosis (mycobacteria), mitochondrial function in the kidney, liver and cell lines. We also perform ultrastructural diagnosis of patient samples to determine ciliary alterations, platelets, kidney diseases and neoplasias."<br><br>TECHNIQUES/EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Polarized light microscopy, Darkfield light microscopy, Transmission Electron Microscopy<br><br>Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, EM tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), Fluorescence (Cross-)Correlation Spectroscopy (FCS/FCCS) | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, Image analysis | Image Data and Image Analysis | Medical image data services, Immuno-gold EM on resin sections | Electron Microscopy | Ultrastructural localization of molecules, Large scale EM | Electron Microscopy | Ultrastructural Analysis in 2D, Pre-embedding immunolabelling | Electron Microscopy | Ultrastructural localization of molecules, Transmission EM of chemically fixed samples | Electron Microscopy | Ultrastructural Analysis in 2D, Transmission EM of cryo-immobilized samples | Electron Microscopy | Ultrastructural Analysis in 2D<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>https://www.incmnsz.mx/opencms/index.html	Juan Carlos Leon Contreras: carlos.leonc@incmnsz.mx]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -99.1565308,19.2879584,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Plataforma de BioImaging de La Plata, Faculty of Medical Sciences</name>
+        <description><![CDATA[DESCRIPTION<br>Plataforma de Microespectroscopías Avanzadas basadas en microscopía confocal espectral, tanto en excitación (405nm+440-790nm) como emisión (410-850nm), con capacidad para determinación cunatitativa de tiempos de vida y superresolución por la técnica de STED con láser de 775nm pulsado. También se cuenta con una incubdora de cabina con control de temperatura, humedad y CO2. En los próximos meses se espera sumarle también un AFM NanoScope Multimode III3a (Digital Instruments) e integrarla con un microscopio LSM410 (Zeiss) y accesorios variso como micrótomos, cuartos de cultivo, etc.).<br><br>TECHNIQUES/EQUIPMENT<br>Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy, Atomic force microscopy<br><br>Atomic Force Microscopy (AFM) | Other Technologies | Sample Characterization, Fluorescence (Cross-)Correlation Spectroscopy (FCS/FCCS) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Recovery after Photobleaching (FRAP) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Single molecule localization microscopy (SMLM) | Light Microscopy | Fluorescence Nanoscopy, Stimulated Emission Depletion Microscopy (STED) | Light Microscopy | Fluorescence Nanoscopy<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Lisandro J.	Falomir Lockhart	lfalomir@med.unlp.edu.ar<br>stellaris8.lp@gmail.com]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -57.9284605,-34.9094501,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Instituto de Pesquisa em Saúde-IPS, Unimontes </name>
+        <description><![CDATA[DESCRIPTION<br>Em 2023, foi inaugurado o Laboratório de Microscopia Avançada, da Universidade Estadual de Montes Claros – LMA/Unimontes, sendo este um órgão multiusuário vinculado ao Instituto de Pesquisa em Saúde e Centro de Ciências Biológicas e da Saúde da Unimontes.<br><br>TECHNIQUES/EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Microscopia Eletrônica de Varredura<br><br>Electron Microscopy (EM) | Electron Microscopy, Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USED IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>https://unimontes.br/laboratorio-de-microscopia-avancada/<br>(+555) (38) 3224-8000	<br>LinkedIn: linkedin.com/in/lma-unimontes-laboratório-de-microscopia-avançada-0617822b5<br><br>André Luiz 	Sena Guimarães]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -43.8788753,-16.7187566,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Servicio de Microscopía Láser Confocal - Centro Científico Tecnológico, CONICET</name>
+        <description><![CDATA[DESCRIPTION<br>Análisis de estructuras, moléculas y partículas con alta resolución y contraste en diversas ramas de la ciencia.<br><br>EQUIPMENT<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy<br><br>TECHNICS<br>Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USED IT?<br>Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>inibibb@inibibb-conicet.gob.ar<br><br>https://inibibb.conicet.gov.ar/servicios/servicio-de-microscopia-confocal-3/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -62.2348581,-38.6664307,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Nanoscopias y Fisicoquímica de Superficies INIFTA-CONICET</name>
+        <description><![CDATA[DESCRIPTION<br>Tha Nanoscopies lab have two AFM microscopes and one Zeis LSM 800 confocal. It supports different kind of samples, including biological or material samples. Our lab is specialized mostly on biomaterials studies. We don´t provide sample preparation<br><br>EQUIPMENT<br>Optical microscopy, Confocal light microscopy, Darkfield light microscopy, Atomic force microscopy<br><br>Atomic Force Microscopy (AFM) | Other Technologies | Sample Characterization, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USE IT?<br>Open to External Users (Academic & Corp), Open by appointment, Companies<br><br>CONTACT<br>Fiorela	Ghilini	<br>fiorelag@inifta.unlp.edu.ar]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -57.9252483,-34.9126792,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Plataforma de microscopia eletrônica Rudolf Barth</name>
+        <description><![CDATA[DESCRIPTION<br>The Rudolf Barth electron microscopy platform provide to the users access to scanning and transmission electron microscopes as well as services on sample preparation steps like ultramicrotomy, critical point drying and sputter coating.<br><br>TECHNOLOGY / TECHNIQUES<br><br>Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy, Transmission EM of chemically fixed samples | Electron Microscopy | Ultrastructural Analysis in 2D<br><br>WHO CAN USE IT?<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Wendell 	Dias:  wendell@ioc.fiocruz.br<br><br>https://www.ioc.fiocruz.br/plataforma-de-microscopia-eletronica-rudolf-barth]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -43.2463844,-22.8741348,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Microscopia Confocal - Facultad de Medicina - UCN</name>
+        <description><![CDATA[DESCRIPTION<br>Confocal microscopy for acquisition and analysis of biological samples<br><br>EQUIPMENT<br>LSM800 Zeiss<br><br>Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN USE IT?<br>Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>Erwin	de la Fuente Ortega: edelafuente@ucn.cl<br>https://sites.google.com/ucn.cl/investifacindcbm-facility/confocal?authuser=0]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -71.3504162,-29.9656102,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>CENTRO INTERDISCIPLINARIO DE INVESTIGACIONES EN TECNOLOGIAS Y DESARROLLO SOCIAL PARA EL NOA (CIITED)</name>
+        <description><![CDATA[DESCRIPTION<br>Servicio integral de microscopía: barrido láser confocal, fluorescencia y óptica. (ST6674). Obtención de imágenes confocal por barrido laser y detección espectral. Análisis cualitativo y/o cuantitativo de marcadores fluorescentes en muestras biológicas (cultivos bacterianos, líneas celulares, etc.) y no biológicas/materiales (Alimentos semi/procesados, biofilm, nanomateriales, etc.). Imágenes con microscopia óptica: campo claro, oscuro, DIC, etc. Búsqueda y/o visualización de especies con auto fluorescencia o marcada con fluoróforos. Destinado a empresas, instituciones educativas o de investigación.<br><br>TECHNIQUES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Polarized light microscopy, Transparency light microscopy<br><br>4Pi microscopy | Light Microscopy | Fluorescence Nanoscopy, Anisotropy/Polarization Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Polarization microscopy (PM) | Light Microscopy | Label-free Imaging<br><br>WHO CAN USE IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>stnmicroscopia@ciited.unju.edu.ar<br>https://ciited.conicet.gov.ar/servicios/<br><br>Marcos Antonio 	Duran: mduran@ciited.unju.edu.ar]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -65.293413,-24.1891383,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro Regional de Análisis de Superficies, Interfaces y Sistemas Nanotecnológicos</name>
+        <description><![CDATA[DESCRIPTION<br>Our current work focuses on the characterization of (1) materials and surfaces -carbons, nanoparticles, polymers- and (2) biological systems or compounds -animal cells, bacteria, yeasts, and proteins- using atomic force microscopy (AFM) and scanning and transmission electron microscopy (SEM and TEM). Specifically for the structural characterization of proteins by TEM, we typically collect negative stain EM data on the TEM microscope of our facility. Besides, we collect cryo-EM data by submitting proposals to external facilities facilities provided by LNNano-CNPEM, and the european programs "iNEXT: Infrastructure for NMR, EM and Xrays for Translational Research" and “Instruct-ERIC: Integrating Biology-European Research Infrastructure Consortium".<br><br>TECHNOLOGIES<br>Atomic force microscopy, Electron microscopy<br><br>Atomic Force Microscopy (AFM) | Other Technologies | Sample Characterization, Cryo Transmission EM (cryoTEM) | Electron Microscopy | Cryo-EM, Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, Image analysis | Image Data and Image Analysis | Biological image data services, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy<br><br>WHO CAN USE IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>cbarbero@exa.unrc.edu.ar<br><br>@IitemaC <br>@Exactas_UNRC<br> https://www.instagram.com/grupoiitema?igsh=aTJ6Y25lYTN3Z2xm ; <br>https://www.instagram.com/facultad.exactas.unrc?igsh=aHBpaXB5aWtsaGkz ; https://www.facebook.com/exactas.unrc<br><br>https://www.conicet.gov.ar/new_scp/detalle.php?keywords=&id=27339&inst=yes&info_general=yes]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -64.2978379,-33.1119728,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Biología Celular y Microscopía, IKIAM</name>
+        <description><![CDATA[DESCRIPTION<br>El Laboratorio de Biología Celular y Microscopía de la Universidad Regional Amazónica Ikiam ofrece servicios integrales en microscopía y cultivo celular para apoyar a grupos de investigación, instituciones públicas y empresas privadas. Brinda acceso a equipamiento avanzado y personal especializado para obtener resultados óptimos en técnicas como microscopía óptica, de fluorescencia y análisis de imágenes. Además, facilita estudios de citotoxicidad, proliferación y mantenimiento de líneas celulares. El laboratorio promueve la investigación interdisciplinaria y la colaboración para contribuir a la conservación y aprovechamiento sostenible de los recursos biológicos de la Amazonía.<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy<br><br>Feedback Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies<br><br>WHO CAN USE IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>biologia.celular@ikiam.edu.ec<br><br>https://www.ikiam.edu.ec/index.php/coordinacioninvestigacioninnovacion/laboratorios-de-investigacion/laboratorio-de-microscopia/<br><br>Instagram - @microscopia_ikiam]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -77.8630824,-0.9480398,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>UNIDAD DE MICROSCOPÍA, INSTITUTO DE NEUROBIOLOGÍA, UNAM</name>
+        <description><![CDATA[DESCRIPTION<br>La Unidad de Microscopía del Instituto de Neurobiología de la UNAM tiene como objetivo<br>apoyar las labores de investigación científica y académica, en el campo de la microscopía<br>fotónica, confocal, multifotónica, de super-resolución y electrónica de transmisión.<br>Se tienen microscopios ópticos fotónicos compuestos de fluorescencia, microscopios<br>confocales (uno de ellos equipado con un laser multifotónico) y un microscopio electrónico de transmisión. La Unidad de Microscopía también dispone de equipo semiautomatizado para procesamiento (fijación, deshidratación e infiltración) corte y tinción de muestras biológicas usando parafina y resinas epóxicas.<br><br>TECHNIQUES/TECHNOLOGY<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Darkfield light microscopy<br>Electron Microscopy (EM) | Electron Microscopy, Image analysis | Image Data and Image Analysis | Biological image data services, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Two-photon microscopy (2P) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACCESS?<br>Open within Institution/University users<br><br>CONTACT<br>Elsa Nydia	Hernandez Ríos:  hrios@unam.mx<br>https://inb.unam.mx/index.php/apoyo-a-la-investigacion/#microscopia ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -100.44507,20.70079,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>UNIDAD DE RESONANCIA MAGNÉTICA, INSTITUTO DE NEUROBIOLOGÍA, UNAM</name>
+        <description><![CDATA[ESCRIPTION<br>"La Unidad de Resonancia Magnética del Instituto de Neurobiología de la UNAM forma parte del Laboratorio Nacional de Imagenología por Resonancia Magnética (LANIREM) y cuenta con equipos de alta tecnología que permiten realizar estudios especializados para diferentes regiones del cuerpo humano, así como diagnosticar daño cerebral en el recién nacido con antecedentes de riesgo.<br>Actualmente la Unidad cuenta con dos resonadores magnéticos, el primero es un resonador estado del arte de 3.0 Teslas, GE modelo Discovery MR750, y el segundo es un equipo Philips Achieva 3.0T TX, sistema de 32 canales con tecnología de MultiTransmit.<br>Estos equipos permiten realizar estudios de alta especialidad y además se fortalece la investigación de frontera en el desarrollo de métodos tempranos de diagnóstico de daño cerebral en niños con antecedentes de riesgo pre- y perinatal, así como de otros proyectos de investigación del personal académico.<br><br>TECHNIQUES/TECHNOLOGY<br>Magnetic resonance<br>MRI/MRS with field < 7T | Human Imaging<br><br>WHO CAN ACCESS?<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Erick Pasaye: lanirem@inb.unam.mx<br>http://www.lanirem.inb.unam.mx/ ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -100.445496,20.701796,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Plataforma de Microscopía de Superresolución, Universidad Nacional de Rosario</name>
+        <description><![CDATA[DESCRIPTION<br>La Plataforma de Microscopía de Superresolución pertenece a la Universidad Nacional de Rosario (Argentina). Es un espacio pensado para ofrecer instancias de investigación, vinculación y docencia, permitiendo el acceso a tecnologías de microscopía de fluorescencia convencional, confocal y de superresolución. Ofrecemos soporte técnico integral durante la adquisición de imágenes. Además, brindamos instancias de formación en microscopía, y capacitación especializada a usuarios. Nuestra misión es potenciar el desarrollo científico regional en Bioimaging, facilitando el acceso a técnicas avanzadas de microscopía. Promovemos la colaboración con otros centros nacionales, y fomentamos el fortalecimiento de las redes científicas internacionales.<br> <br>TEHCNIQUES/TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy, Photo-activated localization microscopy. Total internal reflection fluorescence microscopy<br><br>in vivo optical imaging | Animal & Plant Imaging, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Single molecule localization microscopy (SMLM) | Light Microscopy | Fluorescence Nanoscopy, Total Internal Reflection Fluorescence Microscopy (TIRF) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACCESS?<br>Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>Mariana	Semeniuk: msemeniuk@fbioyf.unr.edu.ar]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -60.6643906,-32.9394625,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratório Temático de Microscopia e Nanotecnologia, INPA</name>
+        <description><![CDATA[DESCRIPTION<br>Laboratory Facilities and Equipment – LTMN Laboratório Temático de Microscopia e Nanotecnologia<br>The building of the LTMN, located on Campus II, occupies a total area of 215.27 m², with a covered area of 295.91 m². It is divided into 12 rooms, including:<br>1 room for optical equipment<br>1 room for ultramicrotomy equipment and knifemakers (glass knife makers)<br>1 room for the transmission electron microscope<br>1 room for the scanning electron microscope<br>1 room for sample preparation, critical point dryer, and sputter coater<br>1 room for the tissue processor (histotechnique) and embedding station with cold plate<br>1 room for chemical handling and weighing<br><br>TECHNIQUES/TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Scanning light microscopy<br><br>Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy<br><br>WHO CAN ACCESS?<br>Open within Institution/University users<br><br>CONTACT<br>Lucas 	Castanhola-Dias:  lucas.castanhola@inpa.gov.br<br><br>https://www.gov.br/inpa/pt-br/Pesquisa/laboratorios/laborat-tematico-de]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -59.9890781,-3.0965625,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopía, ECOSUR</name>
+        <description><![CDATA[DESCRIPTION<br>The microscopy laboratory provides services for obtaining images from scanning electron microscopy. Through the Optical and Electron Microscopy class of the Master's in Science in Natural Resources and Rural Development, it promotes the training of microscopists in the southeastern region of Mexico.<br><br>TECHNIQUES/TECHNOLOGIES<br>Scanning electron microscope<br><br>Electron Microscopy (EM) | Electron Microscopy, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy<br><br>WHO CAN ACCESS?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Roxana	Bautista: rbautista@ecosur.mx<br>https://www.ecosur.mx/laboratorios/tapachula/lmeb/ ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -92.6155918,16.7050946,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Microscopia Electrónica, Universidad Nacional de Cordoba. INICSA, CONICET.</name>
+        <description><![CDATA[DESCRIPTION<br>El Centro de Microscopía Electrónica (CME) fue creado en 1977 como una Unidad dependiente del Rectorado de la Universidad Nacional de Córdoba, con la finalidad de asesorar en el área de la microscopía electrónica, mejorar el uso y aprovechamiento de los equipos de la UNC, así como coordinar y promover la investigación y formación científica en la especialidad.<br> <br>TECHNIQUES/TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Transmission Electron Microscopy<br><br>Electron Microscopy (EM) | Electron Microscopy, Immuno-gold EM on resin sections | Electron Microscopy | Ultrastructural localization of molecules, Large scale EM | Electron Microscopy | Ultrastructural Analysis in 2D, Pre-embedding immunolabelling | Electron Microscopy | Ultrastructural localization of molecules, Transmission EM of chemically fixed samples | Electron Microscopy | Ultrastructural Analysis in 2D, Transmission EM of cryo-immobilized samples | Electron Microscopy | Ultrastructural Analysis in 2D<br><br>WHO CAN ACCESS?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>Juan	Petiti: juan.petiti@unc.edu.ar<br>https://cme.sitios.fcm.unc.edu.ar/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -64.1893025,-31.437651,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BiomedLab, Universidad Galileo</name>
+        <description><![CDATA[DESCRIPTION<br>Our core facility specializes in medical image analysis, with a research focus on developing both traditional and AI-based algorithms for image processing and analysis. Our work spans multiple imaging modalities and includes techniques such as segmentation, registration, and classification.<br><br>TECHOLOGIES/TECHNIQUES<br>Ultrasound<br>Image analysis | Image Data and Image Analysis | Medical image data services<br><br>WHO CAN ACCESS IT?<br>Open within Institution/University users<br><br>CONTACT<br>Andrea	Lara: andrealh@galileo.edu<br>https://www.galileo.edu/page/laboratorio-iib/ ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -90.5056645,14.609474,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía Confocal y Epifluorescencia (UMCE), Facultad de Medicina, UdelaR</name>
+        <description><![CDATA[DESCRIPTION<br>Our core facility provides a microscopy platform that supports both research and teaching at UdelaR (Universidad de la República) and other research institutions across Uruguay. For over ten years, it has operated as an open-access platform specializing in fluorescence and confocal microscopy. Our goal is to make microscopy accessible not only to researchers but also to students beginning their academic journey, through courses and research initiation programs.<br><br>TECHNOLGIES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy<br><br>Fluorescence Recovery after Photobleaching (FRAP) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, High-speed imaging | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, in vivo optical imaging | Animal & Plant Imaging, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACCESS<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Mariana	Di Doménico Firpi<br>confocal.fmed@gmail.com;  mdidomenico@fmed.edu.uy<br><br>www.confocal.fmed.edu.uy<br>@ConfocalFmed, Twitter]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -56.1859970905872,-34.8881585663947,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopía Fotónica Avanzada, Departamento de Biología, Facultad de Química y Biología, Unibversidad de Santiago de Chile </name>
+        <description><![CDATA[DESCRIPTION<br>Servicio de microscopia confocal<br> <br>TECHNOLOGIES<br>Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy<br><br>Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACCESS<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Daniel Manuel 	Valdés <br>daniel.valdes@usach.cl<br>http://qybdigital.usach.cl ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -70.6811624,-33.4476786,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía, IIBO-UNAM (UM-IIBO-UNAM)</name>
+        <description><![CDATA[DESCRIPTION<br>Located in the Central Campus of UNAM, we provide the following services of optical microscopy: Super resolution (SMLM) Microscopy, Laser Scanning Confocal Microscopy, 3D & 4D Visualization & Analysis, Computer-assisted Design-based Stereology, Computer-assisted XYZ Neuron Tracing And Analysis, LSCM XYt, XYZt Live Cell Imaging, FRAP, TIRF Microscopy, Brightfield Z-stack acquisition, Forster Resonance Energy Transfer (FRET), Phase Contrast Microscopy, DIC microscopy, Fluorescence Spinning Disk Imaging, Multiplex Fluorescence, Widefield Fluorescence Microscopy, Brightfield Microscopy, Consultation & Experimental Design.<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Transparency light microscopy, Computer-assisted Design-based Stereology, Computer-assisted XYZ Neuron Tracing And Analysis.<br><br>Fluorescence Recovery after Photobleaching (FRAP) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, High-speed imaging | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, Imaging at Biosafety Level >1 | Light Microscopy | Functional Imaging and specialized methodologies, in vivo optical imaging | Animal & Plant Imaging, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Phase Contrast Imaging (PCI) | Ex-Vivo and Materials Imaging, Single molecule localization microscopy (SMLM) | Light Microscopy | Fluorescence Nanoscopy, Spinning Disk Confocal Microscopy systems (SDCM) | Light Microscopy | Fluorescence Microscopy, Total Internal Reflection Fluorescence Microscopy (TIRF) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACCESS IT?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>Miguel	Tapia Rodríguez<br>umicros@iibiomedicas.unam.mx<br>https://www.biomedicas.unam.mx/servicios/unidad-de-microscopia/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -99.1913146,19.3232746,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cryo-EM - LNNano/CNPEM </name>
+        <description><![CDATA[DESCRIPTION<br>Our open facility features corrected and energy-filtered cryogenic transmission electron microscopy (Cryo-EM) equipment for biomolecule imaging and high-resolution analysis. Cryo-EM is widely used to examine a range of systems, from soft materials to biomolecules, being a powerful technique for researching the structure of proteins. The plunge freezing method for vitrifying samples preserves the native structure of the particles, providing high-resolution structural information on biomolecules. LNNano has state-of-the-art transmission electron cryomicroscopes, two of which are fully equipped to support structural biology projects, with direct electron detectors, energy filter, and phase plate, operating at 200kV and 300kV. The sample preparation laboratories are equipped to support all the necessary sample preparation activities, including an NB-2 room. To support innovation, we provide specialized services and technical-scientific support for projects with companies and industries.<br><br>TECHNOLOGY / TECHNIQUES<br>Electron Microscopy<br><br>Cryo Electron Tomography (cryoET) | Electron Microscopy | Cryo-EM, Electron Microscopy (EM) | Electron Microscopy, EM tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), Transmission EM of chemically fixed samples | Electron Microscopy | Ultrastructural Analysis in 2D, Transmission EM of cryo-immobilized samples | Electron Microscopy | Ultrastructural Analysis in 2D<br><br>ACCESS<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users<br><br>Service is free of charge.<br><br>CONTACT<br>cryo-em@lnnano.cnpem.br<br>Reference person Rodrigo	Portugal<br>rodrigo.portugal@lnnano.cnpem.br <br><br>https://lnnano.cnpem.br/en/facilities-and-divisions/nanobiotechnology-division/electronic-cryomicroscopy-laboratory/<br><br>Rua Giuseppe Máximo Scolfaro, 10.000 Polo II de Alta Tecnologia de Campinas – CEP 13083-100 – Campinas/SP, Brasil.]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -47.0550626,-22.8036028,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Central de Aquisição de Imagens e Microscopia (CAIMi-IBUSP)</name>
+        <description><![CDATA[DESCRIPTION<br>The Central for Image Acquisition and Microscopy (CAIMi-IBUSP) is a multi-user facility equipped with large-scale instruments for high-resolution macro- and microscopic imaging of biological material. The facility includes transmission and scanning electron microscopes, state-of-the-art laser scanning confocal microscopes, a micro-CT scanner, a laser dissection microscope, and various sample preparation instruments.<br><br>Use of the equipment is primarily open to IB researchers (faculty, undergraduate, and graduate students) but may also include users from other USP units. Depending on availability, access can be extended to external researchers, institutions, or companies via the USP Multi platform.<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy, Polarized light microscopy, Darkfield light microscopy<br><br>Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, EM tomography | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM), in vivo optical imaging | Animal & Plant Imaging, Increased resolution confocal microscopy/Image Scanning microscopy | Light Microscopy | Fluorescence Microscopy, Microdissection | Light Microscopy | Functional Imaging and specialized methodologies, Phase Contrast Imaging (PCI) | Ex-Vivo and Materials Imaging, Polarization microscopy (PM) | Light Microscopy | Label-free Imaging, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy, Two-photon microscopy (2P) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACCESS<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>caimi@ib.usp.br<br>https://caimi.ib.usp.br/<br>+55 (11) 3091-7579]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -46.729966,-23.5663675,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Centro de Microscopia Eletrônica - CEME UNIFESP</name>
+        <description><![CDATA[DESCRIPTION<br>The Center for Electron Microscopy (CEME) is a multi-user laboratory stablished in 1990 to provide full microscopy infrastructure and technical support to internal and external biomedical research communities, fostering scientific collaboration beyond institutional boundaries. Our values are grounded in the pursuit of excellence in biological sample preparation for both light and electron microscopy, ensuring high technical quality. We operate with strict methodological and scientific rigor, maintaining reproducibility, accuracy and adherence to established protocols. Above all, we are committed to scientific integrity, fostering ethical practice, transparency, and responsible research in all activities developed within CEME.<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Scanning light microscopy, Transmission electron microscopy <br><br>Electron Microscopy (EM) | Electron Microscopy, Immuno-gold EM on resin sections | Electron Microscopy | Ultrastructural localization of molecules, Serial Blockface SEM (SB-SEM) | Electron Microscopy | Ultrastructural Analysis in 3D (volume EM)<br><br>WHO CAN ACCESS?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>Rita 	Sinigaglia: rita.sinigaglia@unifesp.br<br>+55 11 3385-4343 Ext 2300<br>https://ceme.unifesp.br/ <br>https://www.facebook.com/CEME.UNIFESP<br> https://www.instagram.com/ritasinigaglia<br>linkedin.com/in/rita-sinigaglia-ab5bb717 ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -46.642874,-23.599005,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio Nacional de Microscopía Avanzada-CICESE</name>
+        <description><![CDATA[DESCRIPTION<br>The National Laboratory for Advanced Microscopy (LNMA) at CICESE is part of the National Laboratories supported by SECIHTI. It provides state-of-the-art infrastructure, specialized services, and training in optical microscopy, electron microscopy, and modern bioimaging. Located in the Department of Microbiology, it offers confocal and electron microscopy systems, advanced illumination techniques, and image-analysis workstations. The LNMA supports diverse research fields and maintains a strong commitment to education through courses, workshops, and customized training. It also engages in outreach and communities such as Mexico Bioimaging, promoting best practices in microscopy nationwide.<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Transmission Electron Microscopy, Scannning Electron Microscopy, TIRF<br><br>Electron Microscopy (EM) | Electron Microscopy, Fluorescence Recovery after Photobleaching (FRAP) | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy, Spinning Disk Confocal Microscopy systems (SDCM) | Light Microscopy | Fluorescence Microscopy, Total Internal Reflection Fluorescence Microscopy (TIRF) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACCESS?<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>lnma@cicese.edu.mx<br>+52 6461750500 ext 27071<br>https://lnma.cicese.mx/<br>https://www.facebook.com/LNMA.CICESE/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -116.6652197,31.8675086,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratório Multiusuário de Microscopia Intravital - Instituto Butantan</name>
+        <description><![CDATA[DESCRIPTION<br>O Laboratório Multiusuário de Microscopia Intravital, integrado ao Laboratório de Fisiopatologia do Centro de Desenvolvimento Científico (CDC), é dedicado ao entendimento de eventos dinâmicos da microcirculação. A microscopia intravital (MIV) é uma técnica de imagem óptica que permite a visualização, monitoramento e quantificação de vários eventos biológicos em tempo real, em animais vivos. Esta tecnologia avançou muito nossa compreensão dos processos fisiológicos e fenômenos mediados por patógenos em órgãos específicos.<br> <br>Aplicações<br>Observação in vivo de sistemas biológicos:<br>- Recrutamento leucocitário: quantificar as interações dinâmicas entre leucócitos e endotélio (rolling, adesão e migração celular);<br>- Alterações hemodinâmicas;<br>- Áreas hemorrágicas;<br>- Formação e dissolução de trombos;<br>- Caracterização de fármacos, toxinas e microrganismos sobre atuação na microcirculação.<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Intravital microscopy (brightfield and fluorescence)<br><br>Intravital microscopy (IVM) | Light Microscopy | Functional Imaging and specialized methodologies<br><br>WHO CAN ACCESS?<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>bianca.zychar@fundacaobutantan.org.br<br>https://butantan.gov.br/pesquisa/equipamentos-multiusuarios ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -46.7173042,-23.568369,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratório Integrado de Apoio Técnico-Científico Microscopia Eletrônica (LIME),  NUPEM / UFRJ</name>
+        <description><![CDATA[DESCRIPTION<br>The Laboratório Integrado de Apoio Técnico-Científico Microscopia Eletrônica (LIME) is a multi-user facility at NUPEM/UFRJ aimed at supporting scientific research through the provision of equipment related to the field of electron microscopy. The platform includes a Scanning Electron Microscope, a High-Vacuum Sputter Coater, and a Critical Point Dryer.<br><br>TECHNOLOGIES<br>Scanning Electron Microscopy<br><br>Electron Microscopy (EM) | Electron Microscopy, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy<br><br>WHO CAN ACCESS<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>plataformasmultiusuario@nupem.ufrj.br<br>https://nupem.ufrj.br/lime/  ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -41.7371517,-22.3273637,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratório Integrado de Apoio Técnico-Científico Microscopia Óptica (LIMO), NUPEM/UFRJ
+</name>
+        <description><![CDATA[DESCRIPTION<br>The Laboratório Integrado de Apoio Técnico-Científico Microscopia Óptica (LIMO) is a multi-user facility at NUPEM/UFRJ aimed at supporting scientific research through the provision of equipment related to the field of optical microscopy. The platform includes Fluorescence Microscopes and a High-Resolution Stereomicroscope.<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Transparency light microscopy, Phase contrast microscopy<br><br>in vivo optical imaging | Animal & Plant Imaging<br><br>WHO CAN ACCESS<br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br> plataformasmultiusuario@nupem.ufrj.br<br> https://nupem.ufrj.br/limo/ ]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -41.7370354,-22.3272614,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>GEMEICA, Universidad Industrial de Santander </name>
+        <description><![CDATA[DESCRIPTION<br>The laboratory provides advanced capabilities for biological and biomedical research through state-of-the-art imaging and cytometry platforms. It is equipped with a Cytek Northern Lights spectral flow cytometer, enabling high-dimensional immune phenotyping and multiparametric cellular analysis using full-spectrum detection. In addition, the facility houses a Carl Zeiss LSM 980 confocal microscope with four lasers, supporting high-resolution imaging, cellular localization studies, and quantitative fluorescence microscopy. These platforms allow comprehensive analysis of cellular phenotypes, immune responses, and molecular interactions, supporting basic, translational, and clinical research in immunology, cell biology, and molecular medicine.<br><br>TECHNOLOGIES<br>Optical microscopy, Confocal light microscopy, Microscopio electrónico de barrido<br><br> Electron Microscopy (EM) | Electron Microscopy, Fluorescence Recovery after Photobleaching (FRAP) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies, High-speed imaging | Light Microscopy | Functional Imaging and specialized methodologies, High-throughput microscopy/high content screening (HTM/HCS) | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, Image analysis | Image Data and Image Analysis | Medical image data services, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Live-cell CLEM | Multimodal Correlative Microscopy | Live-cell imaging and EM<br><br>WHO CAN ACCESS<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>Bladimiro	Rincon Orozco <br>blrincon@uis.edu.co]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -73.0666837,6.9946516,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio Nacional de Microscopía Avanzada-IMSS, Centro Médico Nacional Siglo XXI</name>
+        <description><![CDATA[DESCRIPTION<br>The National Laboratory of Advanced Microscopy-IMSS (LNMA-IMSS) is a collaboration between the Mexican Institute of Social Security and the National Autonomous University of Mexico. LNMA-IMSS operates as a core facility offering services and assistance in sample preparation (fresh or paraffin-embedded tissue sections, tissue clearing, labeling and staining), visualization of live or fixed samples using brightfield, epifluorescence and confocal microscopy techniques, as well as image and video capture, and three-dimensional reconstruction of the sample, according to user needs.<br><br>TECHNOLOGIES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, high throughput slide scanning (bright field, fluorescence); multiplex microscopy<br><br>Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, High-throughput microscopy/high content screening (HTM/HCS) | Light Microscopy | Functional Imaging and specialized methodologies, in vivo optical imaging | Animal & Plant Imaging, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACESS<br>Open to External Users (Academic & Corp), Open by appointment, Access conditions apply for the use of certain equipment<br><br>CONTACT<br>Vadim	Perez<br>lnma.cmn.sigloxxi@gmail.com<br>https://lnma-imss.github.io/lnma-imss/<br>https://www.facebook.com/LNMA.IMSS/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -99.1538826,19.4108296,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Complexo de Equipamentos e Laboratórios Multiusuários e Microscopia Avançada (CELMMA) - Universidade Estadual do Ceará</name>
+        <description><![CDATA[DESCRIPTION<br>"The Multiuser Equipment and Laboratories and Advanced Microscopy Complex (CELMMA) is an innovative scientific infrastructure designed to provide technical support and state-of-the-art equipment to researchers, students, and professionals from various fields. Its main objective is to promote access to advanced microscopy technologies and other analytical tools, optimizing the development of multidisciplinary and interinstitutional projects. CELMMA is open to the scientific, technological, and industrial communities.<br><br>Since 2025, CELMMA has been part of the National Research Infrastructure Platform (PNIPE-MCTI), see: https://pnipe.mcti.gov.br/laboratory/33878.<br>Access to equipment, classrooms, as well as visits to the complex for scientific and technological purposes by the academic community, is provided essentially at cost price. Therefore, all users must schedule access through the CELMMA website (https://www.uece.br/celmma). At the time of the request, applicants must attach their project to the system, including information on resources and funding sources for the acquisition of consumables and equipment maintenance, among others.<br><br>TECHNOLOGIES / TECHNIQUES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy, Polarized light microscopy, Darkfield light microscopy<br><br>4Pi microscopy | Light Microscopy | Fluorescence Nanoscopy, Anisotropy/Polarization Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, Challenges Framework | Image Data and Image Analysis | Medical image data services, Correlative X-ray and EM (CXEM) | Multimodal Correlative Microscopy | X-ray and EM, Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Electron Microscopy (EM) | Electron Microscopy, Image analysis | Image Data and Image Analysis | Medical image data services, Light-sheet mesoscopic imaging (SPIM or dSLSM) | Light Microscopy | Mesoscopic Imaging, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy<br><br>WHO CAN ACCESS<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>celmma@uece.br<br>http://www.uece.br/celmma<br>Instagram : @celmma]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -38.5533951,-3.7882864,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Unidad de Microscopía Electrónica (UME) - Universidad del Cauca </name>
+        <description><![CDATA[DESCRIPTION<br>The Electron Microscopy Unit is a laboratory that supports research, teaching and outreach at the University of Cauca, whose purpose is to contribute to the development of research and teaching in basic sciences in the different academic levels of the University of Cauca.<br><br>TECHNOLOGIES / TECHNIQUES<br>Optical microscopy, Fluorescence microscopy, Polarized light microscopy<br><br>Anisotropy/Polarization Microscopy | Light Microscopy | Functional Imaging and specialized methodologies, Electron Microscopy (EM) | Electron Microscopy, Elemental analysis | Electron Microscopy | Scanning Electron Microscopy, Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, Image analysis | Image Data and Image Analysis | Medical image data services, in vivo optical imaging | Animal & Plant Imaging, Microdissection | Light Microscopy | Functional Imaging and specialized methodologies, Phase Contrast Imaging (PCI) | Ex-Vivo and Materials Imaging, Polarization microscopy (PM) | Light Microscopy | Label-free Imaging, Population Imaging | Human Imaging, Population Imaging | Image Data and Image Analysis | Medical image data services, Scanning Electron microscopy (SEM) | Electron Microscopy | Scanning Electron Microscopy<br><br>WHO CAN ACCESS <br>Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>microscopia@unicauca.edu.co<br>http://microscopia.unicauca.edu.co/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -76.6009001,2.4428931,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratorio de Microscopia Optica, Facultad de Ciencias Básicas y Tecnológicas - Universidad del Quindio</name>
+        <description><![CDATA[DESCRIPTION<br>A laboratory dedicated to optical, fluorescence and RAMAN microscopy<br><br>TECHNOLGIES / TECHNIQUES<br>Optical microscopy, Fluorescence microscopy, Polarized light microscopy, Darkfield light microscopy, Transparency light microscopy<br><br>Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Phase Contrast Imaging (PCI) | Ex-Vivo and Materials Imaging, Polarization microscopy (PM) | Light Microscopy | Label-free Imaging, Raman Spectroscopy (RS) | Light Microscopy | Label-free Imaging<br><br>WHO CAN ACCESS<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users<br><br>CONTACT<br>laboratorio.microscopia@uniquindio.edu.co]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -75.6595896,4.5525572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Laboratório de Genética e Cardiologia Molecular - Instituto do Coração</name>
+        <description><![CDATA[DESCRIPTION<br>The Leica Stellaris 8 DIVE FALCON multiphoton confocal microscope (Leica Microsystems) is primarily intended to enable intravital imaging, that is, imaging within living organisms. Intravital microscopy allows the observation of dynamic biological processes in real time within their natural physiological context. This is made possible by the DIVE (“Deep In Vivo Explorer”) module, which enables imaging at great depths and, in some cases, without the need for exogenous labeling (e.g., fibrillar collagen, lipids, sarcomeres, etc.). Additionally, the FALCON (“FAst Lifetime CONtrast”) module makes it possible to distinguish between molecules with similar fluorescence spectra based on their distinct fluorescence lifetimes.<br><br>TECHNOLOGIES / TECHNIQUES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, FLIM, Multiphoton<br><br> Fluorescence-lifetime imaging microscopy (FLIM) | Light Microscopy | Functional Imaging and specialized methodologies, in vivo optical imaging | Animal & Plant Imaging, Intravital microscopy (IVM) | Light Microscopy | Functional Imaging and specialized methodologies, Second/Third Harmonic Generation (SHG/THG) | Light Microscopy | Label-free Imaging, Two-photon microscopy (2P) | Light Microscopy | Fluorescence Microscopy<br><br>WHO CAN ACCESS<br>Open with Full Service available, Open to External Users (Academic & Corp), Open within Institution/University users, Open by appointment<br><br>CONTACT<br>intravital@hc.fm.usp.br<br><br>https://premium.fm.usp.br/index.php?mpg=11.cd.00&lab=MCMF&equipo=155 <br><br>https://www.linkedin.com/in/iuri-cordeiro-valadao/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -46.6682088,-23.5570581,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Plataforma de microscopía avanzada - Facultad de Ciencias Exactas</name>
+        <description><![CDATA[DESCRIPTION <br>The Advanced Microscopy Facility was established to centralize highly complex microscopy equipment, enhancing accessibility, operational efficiency, and long-term development.<br>Its instruments are integrated into the National Microscopy System, a network supported by CONICET and MinCyT.<br>The facility was created through the joint effort of two multi-institutional consortia (PME 2006 and PAE-PME 2007 grants), coordinated by faculty members of the Faculty of Exact Sciences (UNLP).<br>Services include image acquisition and analysis.<br><br>TECHNOLOGIES / TECHNIQUES<br>Optical microscopy, Fluorescence microscopy, Confocal light microscopy, Scanning light microscopy<br><br>Deconvolution Widefield Microscopy (DWM) | Light Microscopy | Fluorescence Microscopy, Fluorescence Recovery after Photobleaching (FRAP) | Light Microscopy | Functional Imaging and specialized methodologies, Fluorescence Resonance Energy Transfer (FRET) | Light Microscopy | Functional Imaging and specialized methodologies, High-speed imaging | Light Microscopy | Functional Imaging and specialized methodologies, Image analysis | Image Data and Image Analysis | Biological image data services, in vivo optical imaging | Animal & Plant Imaging, Laser Scanning Confocal Microscopy (LSCM/CLSM) | Light Microscopy | Fluorescence Microscopy, Live-cell CLEM | Multimodal Correlative Microscopy | Live-cell imaging and EM<br><br>WHO CAN ACCESS<br>Open with Full Service available, Open to External Users (Academic & Corp)<br><br>CONTACT<br>unlp.confocal@gmail.com<br><br>https://plataformamicroscopiaavanzada.biol.unlp.edu.ar/]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            -57.9426637,-34.9081485,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

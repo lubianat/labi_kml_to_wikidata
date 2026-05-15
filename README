@@ -1,0 +1,8 @@
+How to KML to Quickstatements
+
+
+* Make sure you are not infringing copyright
+* Export the KML from Google My Maps (e.g. from https://labi.lat/core-facilities/)
+* Adapt the Python code
+* Use https://qs-dev.toolforge.org/batch/new/
+* Enjoy life

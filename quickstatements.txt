@@ -1,0 +1,989 @@
+
+CREATE
+LAST|Lmul|"Laboratorio Nacional de Microscopía Avanzada, Instituto De Biotecnología, UNAM"
+LAST|Len|"Laboratorio Nacional de Microscopía Avanzada, Instituto De Biotecnología, UNAM"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@18.9836358/-99.2343937|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Advanced Bioimaging Unit, Institut Pasteur de Montevideo"
+LAST|Len|"Advanced Bioimaging Unit, Institut Pasteur de Montevideo"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q77
+LAST|P625|@-34.8834579/-56.1184537|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía Electrónica, Faculty of Sciences UdelaR"
+LAST|Len|"Unidad de Microscopía Electrónica, Faculty of Sciences UdelaR"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q77
+LAST|P625|@-34.8820816/-56.1172877|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía Avanzada UMA, Pontificia Universidad Católica de Chile"
+LAST|Len|"Unidad de Microscopía Avanzada UMA, Pontificia Universidad Católica de Chile"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-33.4418068/-70.6399544|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopia Aplicada a Estudios Moleculares y Celulares (LAMAE), Faculty of Engineering (UNER)"
+LAST|Len|"Laboratorio de Microscopia Aplicada a Estudios Moleculares y Celulares (LAMAE), Faculty of Engineering (UNER)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-31.8326845/-60.5216529|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Lab. Molec. Neurobiology/Superresolution Microscopy."
+LAST|Len|"Lab. Molec. Neurobiology/Superresolution Microscopy."
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.616554/-58.3652934|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"UFMG Microscopy Center"
+LAST|Len|"UFMG Microscopy Center"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-19.8755741/-43.9685134|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"CENTRO NACIONAL DE BIOLOGIA ESTRUTURAL E BIOIMAGEM"
+LAST|Len|"CENTRO NACIONAL DE BIOLOGIA ESTRUTURAL E BIOIMAGEM"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.8416728/-43.2348893|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Facilidades de Apoio a Pesquisa (CEFAP-USP)"
+LAST|Len|"Centro de Facilidades de Apoio a Pesquisa (CEFAP-USP)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-23.5684518/-46.7335653|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Investigación en Ciencias Biomedicas, Pontifical Xavierian University"
+LAST|Len|"Unidad de Investigación en Ciencias Biomedicas, Pontifical Xavierian University"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q739
+LAST|P625|@4.6284875/-74.0646645|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Imaging and Microscopy Facility, Leloir Institute Foundation"
+LAST|Len|"Imaging and Microscopy Facility, Leloir Institute Foundation"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.6042661/-58.4341409|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Plataforma de Microscopía Confocal / Laboratorio de Neurobiología Comparada,  Instituto de Investigaciones Biologicas Clemente estable."
+LAST|Len|"Plataforma de Microscopía Confocal / Laboratorio de Neurobiología Comparada,  Instituto de Investigaciones Biologicas Clemente estable."
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q77
+LAST|P625|@-34.8875445/-56.1426497|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Servicio de Microscopía de fluorescencia y electrónica, Instituto De Histologia Y Embriologia De Mendoza IHEM"
+LAST|Len|"Servicio de Microscopía de fluorescencia y electrónica, Instituto De Histologia Y Embriologia De Mendoza IHEM"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-32.883406/-68.8753909|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopía, Facultad de Ciencias Exactas y Naturales UNCuyo"
+LAST|Len|"Laboratorio de Microscopía, Facultad de Ciencias Exactas y Naturales UNCuyo"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-32.8833086/-68.8682217|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Microscopy Platform Electron Microscopy Rudolph Barth - FIOCRUZ"
+LAST|Len|"Microscopy Platform Electron Microscopy Rudolph Barth - FIOCRUZ"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.8776235/-43.2439642|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopía e Histología Vegetal CICY"
+LAST|Len|"Laboratorio de Microscopía e Histología Vegetal CICY"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@21.0291144/-89.638652|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Microscopía (MicroCore), UNIANDES"
+LAST|Len|"Centro de Microscopía (MicroCore), UNIANDES"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q739
+LAST|P625|@4.60155555555556/-74.0658611111111|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía Avanzada, BioMimic InEcol"
+LAST|Len|"Unidad de Microscopía Avanzada, BioMimic InEcol"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@19.5130121/-96.9453137|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"LNBio - Laboratório Nacional de Biociências"
+LAST|Len|"LNBio - Laboratório Nacional de Biociências"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.8039351/-47.0536574|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía, Universidad Mayor (UM^2)"
+LAST|Len|"Unidad de Microscopía, Universidad Mayor (UM^2)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-33.377296/-70.616036|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"ADMiRA (Advanced Microscopy Applications Unit)"
+LAST|Len|"ADMiRA (Advanced Microscopy Applications Unit)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@19.2892743/-99.1607547|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratório de Microscopia Eletrônica"
+LAST|Len|"Laboratório de Microscopia Eletrônica"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-7.2382238/-39.4153503|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro Integral De Microscopia Electrónica"
+LAST|Len|"Centro Integral De Microscopia Electrónica"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-26.8291786/-65.2769853|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Plataforma Argentina de Biología Estructural y Metabolómica (PLABEM)"
+LAST|Len|"Plataforma Argentina de Biología Estructural y Metabolómica (PLABEM)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-32.970302/-60.6247243|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Research Center in Microscopic Structures"
+LAST|Len|"Research Center in Microscopic Structures"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q800
+LAST|P625|@9.940196/-84.0437968|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Smithsonian Tropical Research Institute (STRI) - Microscopy Center"
+LAST|Len|"Smithsonian Tropical Research Institute (STRI) - Microscopy Center"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q804
+LAST|P625|@8.9614983/-79.5473269|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Microscopía de Fluorescencia Gregorio Weber"
+LAST|Len|"Centro de Microscopía de Fluorescencia Gregorio Weber"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.5424906/-58.4428131|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Alta Resolución (LAR), CURE, Udelar"
+LAST|Len|"Laboratorio de Alta Resolución (LAR), CURE, Udelar"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q77
+LAST|P625|@-34.489863/-54.3210435|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopía Confocal"
+LAST|Len|"Laboratorio de Microscopía Confocal"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-33.4512958/-70.6676967|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Micro y Nano Biotecnología, Centro de Instrumentación de Microscopía"
+LAST|Len|"Laboratorio de Micro y Nano Biotecnología, Centro de Instrumentación de Microscopía"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@19.498896/-99.1456769|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Entrenamiento de microscopía SANITAS"
+LAST|Len|"Centro de Entrenamiento de microscopía SANITAS"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q739
+LAST|P625|@4.8775968/-74.0369186|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"CMABio - Centro Multiusuário para Análise de Fenômenos Biomédicos"
+LAST|Len|"CMABio - Centro Multiusuário para Análise de Fenômenos Biomédicos"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-3.1193349/-60.0061496|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopía Confocal"
+LAST|Len|"Laboratorio de Microscopía Confocal"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-35.4354218/-71.6199998|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Instituto de Investigaciones Biotecnológicas"
+LAST|Len|"Instituto de Investigaciones Biotecnológicas"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.5796638/-58.5249377|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Investigaciones en Bionanociencias (CIBION)"
+LAST|Len|"Centro de Investigaciones en Bionanociencias (CIBION)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.5817973/-58.4284272|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Instituto de Fisiología y Biofísica Bernardo Houssay (IFIBIO Houssay)"
+LAST|Len|"Instituto de Fisiología y Biofísica Bernardo Houssay (IFIBIO Houssay)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.598056/-58.3982543|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía, Fundación Ciencia y Vida"
+LAST|Len|"Unidad de Microscopía, Fundación Ciencia y Vida"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-33.4727733/-70.6176362|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Servicio de Microscopia Avanzada"
+LAST|Len|"Servicio de Microscopia Avanzada"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.557967/-58.4587959|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio Ensamblaje Viral - Microscopía Electrónica de Transmisión"
+LAST|Len|"Laboratorio Ensamblaje Viral - Microscopía Electrónica de Transmisión"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@22.1515137/-101.0250966|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Plataforma de Microscopía Confocal y de Epi-fluorescencia"
+LAST|Len|"Plataforma de Microscopía Confocal y de Epi-fluorescencia"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.5817447/-58.4283162|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Citometría IMSS - Zacatecas"
+LAST|Len|"Citometría IMSS - Zacatecas"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@22.7753798/-102.5794982|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Image Acquisition and Processing Center- CAPI"
+LAST|Len|"Image Acquisition and Processing Center- CAPI"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-19.8678839/-43.9667649|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de instrumentación óptica y materiales, Universidad de Carabobo"
+LAST|Len|"Laboratorio de instrumentación óptica y materiales, Universidad de Carabobo"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q717
+LAST|P625|@10.2761782/-68.0167036|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía del Instituto de Bología Molecular y Celular de Rosario (UM-IBR)"
+LAST|Len|"Unidad de Microscopía del Instituto de Bología Molecular y Celular de Rosario (UM-IBR)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-32.9700963/-60.625139|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Investigación Básica en Psicología, Facultad de Psicología"
+LAST|Len|"Centro de Investigación Básica en Psicología, Facultad de Psicología"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q77
+LAST|P625|@-34.8995195/-56.1788955|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Grupo de Biofotónica, LEC Laboratorio de Electrónica Cuántica, UBA"
+LAST|Len|"Grupo de Biofotónica, LEC Laboratorio de Electrónica Cuántica, UBA"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.5438894/-58.4396099|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"REDECA - Red de Equipamiento Científico Avanzado, Facultad de Medicina, UChile"
+LAST|Len|"REDECA - Red de Equipamiento Científico Avanzado, Facultad de Medicina, UChile"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-33.4194082/-70.6558249|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopía Óptica (LMO)"
+LAST|Len|"Laboratorio de Microscopía Óptica (LMO)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@21.1537988/-101.7047953|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Microscopías Avanzadas (CMA)"
+LAST|Len|"Centro de Microscopías Avanzadas (CMA)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.5425259/-58.4425181|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad Microscopia Confocal Instituto de Biología - Universidad de Antoquia"
+LAST|Len|"Unidad Microscopia Confocal Instituto de Biología - Universidad de Antoquia"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q739
+LAST|P625|@6.2677479/-75.5688416|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Nanociencia y Nanotencología CENCINAT, Universidad de las Fuerzas Armadas ESPE"
+LAST|Len|"Centro de Nanociencia y Nanotencología CENCINAT, Universidad de las Fuerzas Armadas ESPE"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q736
+LAST|P625|@-0.3148217/-78.4425119|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de equipos de alta tecnología, Universidad Peruana Cayetano Heredia - Campus Central"
+LAST|Len|"Laboratorio de equipos de alta tecnología, Universidad Peruana Cayetano Heredia - Campus Central"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q419
+LAST|P625|@-12.0239773/-77.0565049|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía Electrónica, Zeiss Reference Center, Universidad Austral de Chile (UME-UACh)"
+LAST|Len|"Unidad de Microscopía Electrónica, Zeiss Reference Center, Universidad Austral de Chile (UME-UACh)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-39.8068689/-73.24903|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopia e Imagen- Universidad Nacional de Colombia Sede Palmira"
+LAST|Len|"Laboratorio de Microscopia e Imagen- Universidad Nacional de Colombia Sede Palmira"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q739
+LAST|P625|@3.5119486/-76.3073892|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Electron Microscopy Laboratory (LME)-INFABIC"
+LAST|Len|"Electron Microscopy Laboratory (LME)-INFABIC"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.8165881/-47.0671792|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Instituto de Investigaciones Bioquímicas de Bahía Blanca (INIBIBB)"
+LAST|Len|"Instituto de Investigaciones Bioquímicas de Bahía Blanca (INIBIBB)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-38.6659603/-62.2342859|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratório de Microscopia Confocal - LMC, UNIPEX - FMB"
+LAST|Len|"Laboratório de Microscopia Confocal - LMC, UNIPEX - FMB"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.8873899/-48.4979396|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Microscopy Unit | Faculty of Medicine | National Autonomous University of Mexico (UNAM) - UMICFM"
+LAST|Len|"Microscopy Unit | Faculty of Medicine | National Autonomous University of Mexico (UNAM) - UMICFM"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@19.3339355/-99.1796025|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"CEMINCO - Centro de Micro y Nanoscopía de Córdoba, CONICET-UNC"
+LAST|Len|"CEMINCO - Centro de Micro y Nanoscopía de Córdoba, CONICET-UNC"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-31.4339981/-64.1852032|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Biología del Desarrollo, Pontificia Universidad Católica del Ecuador"
+LAST|Len|"Laboratorio de Biología del Desarrollo, Pontificia Universidad Católica del Ecuador"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q736
+LAST|P625|@-0.210836933376307/-78.4913324317774|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratório de Microscopia Avançada (LMA), Hospital Universitário Clemente de Faria"
+LAST|Len|"Laboratório de Microscopia Avançada (LMA), Hospital Universitário Clemente de Faria"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-16.733784/-43.8723|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Microscopy laboratory, Regional College Amazon Ikiam"
+LAST|Len|"Microscopy laboratory, Regional College Amazon Ikiam"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q736
+LAST|P625|@-0.9504963/-77.862595|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Núcleo integrado de Microscopia Avanzada, Instituto de Investigaciones Científicas y Servicios de Alta Tecnología de Panamá AIP"
+LAST|Len|"Núcleo integrado de Microscopia Avanzada, Instituto de Investigaciones Científicas y Servicios de Alta Tecnología de Panamá AIP"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q804
+LAST|P625|@9.0014411/-79.5842479|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Electro Microscopy Laboratory, CONICET Bahía Blanca"
+LAST|Len|"Electro Microscopy Laboratory, CONICET Bahía Blanca"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-38.665525/-62.2347342|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"LME Laboratorio de Microscopía Electrónica CCT Rosario, IFIR CONICET-UNR Rosario Physics Institute"
+LAST|Len|"LME Laboratorio de Microscopía Electrónica CCT Rosario, IFIR CONICET-UNR Rosario Physics Institute"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-32.9703605/-60.6253574|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Salvador Zubirán National Institute of Health Sciences and Nutrition"
+LAST|Len|"Salvador Zubirán National Institute of Health Sciences and Nutrition"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@19.2879584/-99.1565308|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Plataforma de BioImaging de La Plata, Faculty of Medical Sciences"
+LAST|Len|"Plataforma de BioImaging de La Plata, Faculty of Medical Sciences"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.9094501/-57.9284605|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Instituto de Pesquisa em Saúde-IPS, Unimontes"
+LAST|Len|"Instituto de Pesquisa em Saúde-IPS, Unimontes"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-16.7187566/-43.8788753|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Servicio de Microscopía Láser Confocal - Centro Científico Tecnológico, CONICET"
+LAST|Len|"Servicio de Microscopía Láser Confocal - Centro Científico Tecnológico, CONICET"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-38.6664307/-62.2348581|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Nanoscopias y Fisicoquímica de Superficies INIFTA-CONICET"
+LAST|Len|"Laboratorio de Nanoscopias y Fisicoquímica de Superficies INIFTA-CONICET"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.9126792/-57.9252483|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Plataforma de microscopia eletrônica Rudolf Barth"
+LAST|Len|"Plataforma de microscopia eletrônica Rudolf Barth"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.8741348/-43.2463844|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Microscopia Confocal - Facultad de Medicina - UCN"
+LAST|Len|"Microscopia Confocal - Facultad de Medicina - UCN"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-29.9656102/-71.3504162|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"CENTRO INTERDISCIPLINARIO DE INVESTIGACIONES EN TECNOLOGIAS Y DESARROLLO SOCIAL PARA EL NOA (CIITED)"
+LAST|Len|"CENTRO INTERDISCIPLINARIO DE INVESTIGACIONES EN TECNOLOGIAS Y DESARROLLO SOCIAL PARA EL NOA (CIITED)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-24.1891383/-65.293413|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro Regional de Análisis de Superficies, Interfaces y Sistemas Nanotecnológicos"
+LAST|Len|"Centro Regional de Análisis de Superficies, Interfaces y Sistemas Nanotecnológicos"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-33.1119728/-64.2978379|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Biología Celular y Microscopía, IKIAM"
+LAST|Len|"Laboratorio de Biología Celular y Microscopía, IKIAM"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q736
+LAST|P625|@-0.9480398/-77.8630824|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"UNIDAD DE MICROSCOPÍA, INSTITUTO DE NEUROBIOLOGÍA, UNAM"
+LAST|Len|"UNIDAD DE MICROSCOPÍA, INSTITUTO DE NEUROBIOLOGÍA, UNAM"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@20.70079/-100.44507|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"UNIDAD DE RESONANCIA MAGNÉTICA, INSTITUTO DE NEUROBIOLOGÍA, UNAM"
+LAST|Len|"UNIDAD DE RESONANCIA MAGNÉTICA, INSTITUTO DE NEUROBIOLOGÍA, UNAM"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@20.701796/-100.445496|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Plataforma de Microscopía de Superresolución, Universidad Nacional de Rosario"
+LAST|Len|"Plataforma de Microscopía de Superresolución, Universidad Nacional de Rosario"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-32.9394625/-60.6643906|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratório Temático de Microscopia e Nanotecnologia, INPA"
+LAST|Len|"Laboratório Temático de Microscopia e Nanotecnologia, INPA"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-3.0965625/-59.9890781|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopía, ECOSUR"
+LAST|Len|"Laboratorio de Microscopía, ECOSUR"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@16.7050946/-92.6155918|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Microscopia Electrónica, Universidad Nacional de Cordoba. INICSA, CONICET."
+LAST|Len|"Centro de Microscopia Electrónica, Universidad Nacional de Cordoba. INICSA, CONICET."
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-31.437651/-64.1893025|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"BiomedLab, Universidad Galileo"
+LAST|Len|"BiomedLab, Universidad Galileo"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q774
+LAST|P625|@14.609474/-90.5056645|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía Confocal y Epifluorescencia (UMCE), Facultad de Medicina, UdelaR"
+LAST|Len|"Unidad de Microscopía Confocal y Epifluorescencia (UMCE), Facultad de Medicina, UdelaR"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q77
+LAST|P625|@-34.8881585663947/-56.1859970905872|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopía Fotónica Avanzada, Departamento de Biología, Facultad de Química y Biología, Unibversidad de Santiago de Chile"
+LAST|Len|"Laboratorio de Microscopía Fotónica Avanzada, Departamento de Biología, Facultad de Química y Biología, Unibversidad de Santiago de Chile"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q298
+LAST|P625|@-33.4476786/-70.6811624|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía, IIBO-UNAM (UM-IIBO-UNAM)"
+LAST|Len|"Unidad de Microscopía, IIBO-UNAM (UM-IIBO-UNAM)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@19.3232746/-99.1913146|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Cryo-EM - LNNano/CNPEM"
+LAST|Len|"Cryo-EM - LNNano/CNPEM"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.8036028/-47.0550626|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Central de Aquisição de Imagens e Microscopia (CAIMi-IBUSP)"
+LAST|Len|"Central de Aquisição de Imagens e Microscopia (CAIMi-IBUSP)"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-23.5663675/-46.729966|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Centro de Microscopia Eletrônica - CEME UNIFESP"
+LAST|Len|"Centro de Microscopia Eletrônica - CEME UNIFESP"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-23.599005/-46.642874|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio Nacional de Microscopía Avanzada-CICESE"
+LAST|Len|"Laboratorio Nacional de Microscopía Avanzada-CICESE"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@31.8675086/-116.6652197|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratório Multiusuário de Microscopia Intravital - Instituto Butantan"
+LAST|Len|"Laboratório Multiusuário de Microscopia Intravital - Instituto Butantan"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-23.568369/-46.7173042|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratório Integrado de Apoio Técnico-Científico Microscopia Eletrônica (LIME),  NUPEM / UFRJ"
+LAST|Len|"Laboratório Integrado de Apoio Técnico-Científico Microscopia Eletrônica (LIME),  NUPEM / UFRJ"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.3273637/-41.7371517|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratório Integrado de Apoio Técnico-Científico Microscopia Óptica (LIMO), NUPEM/UFRJ"
+LAST|Len|"Laboratório Integrado de Apoio Técnico-Científico Microscopia Óptica (LIMO), NUPEM/UFRJ"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-22.3272614/-41.7370354|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"GEMEICA, Universidad Industrial de Santander"
+LAST|Len|"GEMEICA, Universidad Industrial de Santander"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q739
+LAST|P625|@6.9946516/-73.0666837|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio Nacional de Microscopía Avanzada-IMSS, Centro Médico Nacional Siglo XXI"
+LAST|Len|"Laboratorio Nacional de Microscopía Avanzada-IMSS, Centro Médico Nacional Siglo XXI"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q96
+LAST|P625|@19.4108296/-99.1538826|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Complexo de Equipamentos e Laboratórios Multiusuários e Microscopia Avançada (CELMMA) - Universidade Estadual do Ceará"
+LAST|Len|"Complexo de Equipamentos e Laboratórios Multiusuários e Microscopia Avançada (CELMMA) - Universidade Estadual do Ceará"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-3.7882864/-38.5533951|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Unidad de Microscopía Electrónica (UME) - Universidad del Cauca"
+LAST|Len|"Unidad de Microscopía Electrónica (UME) - Universidad del Cauca"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q739
+LAST|P625|@2.4428931/-76.6009001|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratorio de Microscopia Optica, Facultad de Ciencias Básicas y Tecnológicas - Universidad del Quindio"
+LAST|Len|"Laboratorio de Microscopia Optica, Facultad de Ciencias Básicas y Tecnológicas - Universidad del Quindio"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q739
+LAST|P625|@4.5525572/-75.6595896|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Laboratório de Genética e Cardiologia Molecular - Instituto do Coração"
+LAST|Len|"Laboratório de Genética e Cardiologia Molecular - Instituto do Coração"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q155
+LAST|P625|@-23.5570581/-46.6682088|S854|"https://labi.lat/core-facilities/"
+
+
+CREATE
+LAST|Lmul|"Plataforma de microscopía avanzada - Facultad de Ciencias Exactas"
+LAST|Len|"Plataforma de microscopía avanzada - Facultad de Ciencias Exactas"
+LAST|Den|"imaging facility in Latin America"
+LAST|P463|Q138460448|S854|"https://labi.lat/core-facilities/"
+LAST|P31|Q139806488
+LAST|P17|Q414
+LAST|P625|@-34.9081485/-57.9426637|S854|"https://labi.lat/core-facilities/"
